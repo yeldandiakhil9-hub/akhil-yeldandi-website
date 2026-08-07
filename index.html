@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhil Yeldandi | Luxury Wedding Photography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="premium-nav">
+        <h2 class="logo">
+            <span class="logo-first">AKHIL</span>
+            <span class="logo-divider">◆</span>
+            <span class="logo-last">YELDANDI</span>
+        </h2>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+<header class="hero">
+
+    <!-- Cinematic background layers -->
+    <div class="hero-bg-layer"></div>
+    <div class="hero-vignette"></div>
+    <div class="hero-film-grain"></div>
+
+    <!-- Subtle atmospheric edge glow — corners only -->
+    <div class="bokeh-container">
+        <span class="bokeh b1"></span>
+        <span class="bokeh b2"></span>
+        <span class="bokeh b3"></span>
+        <span class="bokeh b4"></span>
+    </div>
+
+    <!-- Decorative gold lines -->
+    <div class="deco-lines">
+        <span class="deco-line dl-left"></span>
+        <span class="deco-line dl-right"></span>
+    </div>
+    <!-- Upper-left cinematic golden light source -->
+    <div class="hero-light-source"></div>
+
+    <!-- Center content -->
+    <div class="hero-content">
+        <div class="hero-divider-top">
+            <span class="divider-line"></span>
+            <span class="divider-diamond">◆</span>
+            <span class="divider-line"></span>
+        </div>
+        <h1 class="hero-title">AKHIL YELDANDI</h1>
+        <div class="hero-divider-bottom">
+            <span class="divider-line"></span>
+            <span class="divider-diamond">◆</span>
+            <span class="divider-line"></span>
+        </div>
+        <p class="hero-subtitle">Photography is not just my profession; it is my passion.</p>
+        <div class="hero-cta-group">
+            <a href="#gallery" class="hero-btn-primary">View Portfolio</a>
+            <a href="#contact" class="hero-btn-secondary">Book Your Shoot</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-num">6+</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom cinematic bar -->
+    <div class="hero-bottom-bar">
+        <span class="scroll-cue">
+            <span class="scroll-cue-text">SCROLL</span>
+            <span class="scroll-cue-arrow">↓</span>
+        </span>
+    </div>
+
+</header>
+<section class="about" id="about">
+    <h2>About Me</h2>
+
+    <h3>Turning Moments Into Timeless Memories</h3>
+
+    <p>
+        I am a passionate photographer with over <b>6 years of experience</b>
+        in capturing stories, emotions, and unforgettable moments through the art of photography.
+    </p>
+
+    <p>
+        Over the years, I have had the privilege of working across
+        <b>Wedding Photography, Documentary Photography, Model & Portrait Shoots</b>,
+        and various creative projects. Each assignment has helped me understand the
+        beauty of real emotions, natural expressions, and the small details that make
+        every moment special.
+    </p>
+
+    <p>
+        I believe that great photography is not just about creating beautiful images;
+        it is about <b>capturing emotions, preserving memories, and telling meaningful stories</b>
+        that can be cherished for years to come.
+    </p>
+
+    <p>
+        My approach is simple: I take the time to understand every story, capture
+        genuine emotions, and create photographs that are timeless and unforgettable.
+    </p>
+
+    <p>
+        Photography is not just my profession; it is my passion, my creativity,
+        and something I truly love.
+    </p>
+
+</section>
+   <section class="services" id="services">
+
+    <h2>My Services</h2>
+
+    <div class="service-box">
+
+        <div class="card">
+            <h3>Wedding Photography</h3>
+            <p>Capturing beautiful emotions, celebrations, and unforgettable moments of your special day.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pre-Wedding Photography</h3>
+            <p>Creative and romantic photography that tells your unique love story before the big day.</p>
+        </div>
+
+        <div class="card">
+            <h3>Kids Photography</h3>
+            <p>Beautiful and natural photographs that capture the innocence, joy, and personality of children.</p>
+        </div>
+
+        <div class="card">
+            <h3>Portrait Photography</h3>
+            <p>Creating timeless portraits that reflect your personality, confidence, and natural emotions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Event Photography</h3>
+            <p>Professional coverage for corporate events, celebrations, and special occasions of all scales.</p>
+        </div>
+
+        <div class="card">
+            <h3>Documentary Photography</h3>
+            <p>Capturing real stories, authentic emotions, and meaningful moments as they naturally unfold.</p>
+        </div>
+
+        <div class="card">
+            <h3>Model / Fashion Photography</h3>
+            <p>Striking editorial and fashion photography that highlights style, character, and visual storytelling.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="gallery" id="gallery">
+
+    <h2>Photo Gallery</h2>
+    <p class="gallery-sub">Select a category to explore</p>
+
+    <!-- ── LEVEL 1: MAIN CATEGORY CARDS ── -->
+    <div class="gallery-categories" id="galleryCategoryGrid"></div>
+
+    <!-- ── LEVEL 2: SUB-FOLDER CARDS (shown when category has subfolders) ── -->
+    <div class="sub-folder-view" id="subFolderView" style="display:none;">
+        <div class="sub-gallery-header">
+            <button class="sub-back-btn" id="backToCategoriesBtn">
+                <span class="sub-back-arrow">←</span>
+                <span>All Categories</span>
+            </button>
+            <h3 class="sub-gallery-title" id="subFolderViewTitle"></h3>
+            <div></div>
+        </div>
+        <div class="gallery-categories sub-folder-grid" id="subFolderGrid"></div>
+    </div>
+
+    <!-- ── LEVEL 3: PHOTO GRID ── -->
+    <div class="sub-gallery" id="subGallery" style="display:none;">
+        <div class="sub-gallery-header">
+            <button class="sub-back-btn" id="subBackBtn">
+                <span class="sub-back-arrow">←</span>
+                <span id="subBackLabel">All Categories</span>
+            </button>
+            <h3 class="sub-gallery-title" id="subGalleryTitle"></h3>
+            <div></div>
+        </div>
+        <div class="sub-gallery-grid" id="subGalleryGrid"></div>
+    </div>
+
+    <!-- ── VIDEO GALLERY ── -->
+    <div id="videoGallerySection">
+        <h2 class="video-gallery-heading">Video Gallery</h2>
+        <p class="gallery-sub" id="videoGallerySub">Select a category to watch</p>
+
+        <!-- Level 1: video category cards -->
+        <div class="gallery-categories" id="videoCategoryGrid"></div>
+
+        <!-- Level 2: video grid for a selected category -->
+        <div class="sub-gallery" id="videoSubGallery" style="display:none;">
+            <div class="sub-gallery-header">
+                <button class="sub-back-btn" id="videoBackBtn">
+                    <span class="sub-back-arrow">←</span>
+                    <span id="videoBackLabel">All Videos</span>
+                </button>
+                <h3 class="sub-gallery-title" id="videoSubTitle"></h3>
+                <div></div>
+            </div>
+            <div class="video-grid" id="videoGrid"></div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     FULLSCREEN LIGHTBOX
+══════════════════════════════════════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" style="display:none;">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&#x2715;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">&#x2039;</button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">&#x203a;</button>
+    <div class="lightbox-img-wrap">
+        <img src="" alt="" id="lightboxImg" class="lightbox-img">
+    </div>
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+</div>
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>
+        Let's create beautiful memories together.
+        Feel free to contact me for your next photography project.
+    </p>
+
+    <p>📞 9032613412</p>
+
+    <p>📧 yeldandiakhil9@gmail.com</p>
+
+    <a href="tel:9032613412" class="contact-btn">
+        Call Now
+    </a>
+
+</section>
+<a class="whatsapp" href="https://wa.me/919032613412" target="_blank">
+    WhatsApp
+</a>
+<footer>
+
+    <h3>AKHIL YELDANDI</h3>
+
+    <p>
+        Capturing Moments. Creating Memories.
+    </p>
+
+    <p>
+        Follow me on Instagram
+    </p>
+
+    <a href="https://www.instagram.com/kalyanam_storiess/" target="_blank" rel="noopener noreferrer">
+    Instagram
+</a>
+
+    <p>
+        © 2026 AKHIL YELDANDI. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script>
+/* ============================================================
+   AKHIL YELDANDI — GALLERY ENGINE
+   Photos are scanned automatically from the Images/ folder.
+   Drop a photo into Images/<category>/ and refresh — done.
+   No code editing ever needed.
+   ============================================================ */
+
+
+/* ============================================================
+   STATE
+   ============================================================ */
+let currentPhotos      = [];
+let currentIndex       = 0;
+let activeCategoryData = null;
+
+
+/* ============================================================
+   DOM REFERENCES
+   ============================================================ */
+const catGrid          = document.getElementById('galleryCategoryGrid');
+const subFolderView    = document.getElementById('subFolderView');
+const subFolderGrid    = document.getElementById('subFolderGrid');
+const subFolderTitle   = document.getElementById('subFolderViewTitle');
+const backToCatsBtn    = document.getElementById('backToCategoriesBtn');
+
+const subGallery       = document.getElementById('subGallery');
+const subGalleryGrid   = document.getElementById('subGalleryGrid');
+const subGalleryTitle  = document.getElementById('subGalleryTitle');
+const subBackBtn       = document.getElementById('subBackBtn');
+const subBackLabel     = document.getElementById('subBackLabel');
+
+const lightbox         = document.getElementById('lightbox');
+const lightboxImg      = document.getElementById('lightboxImg');
+const lightboxClose    = document.getElementById('lightboxClose');
+const lightboxPrev     = document.getElementById('lightboxPrev');
+const lightboxNext     = document.getElementById('lightboxNext');
+const lightboxBg       = document.getElementById('lightboxBackdrop');
+const lightboxCounter  = document.getElementById('lightboxCounter');
+
+
+/* ============================================================
+   HELPERS — build a cat-card element
+   ============================================================ */
+function makeCatCard(coverSrc, title, icon, onClick) {
+    const card = document.createElement('div');
+    card.className = 'cat-card';
+    card.innerHTML = `
+        <div class="cat-card-img-wrap">
+            <img src="${coverSrc || ''}" alt="${title}" loading="lazy"
+                 onerror="this.closest('.cat-card-img-wrap').classList.add('cat-no-image')">
+            <div class="cat-card-overlay">
+                <span class="cat-card-explore">Explore Gallery ›</span>
+            </div>
+        </div>
+        <div class="cat-card-label">
+            <span class="cat-card-icon">${icon}</span>
+            <span class="cat-card-name">${title}</span>
+        </div>`;
+    card.addEventListener('click', onClick);
+    return card;
+}
+
+
+/* ============================================================
+   LEVEL 1 — fetch gallery data from server and build cards
+   ============================================================ */
+function buildCategoryGrid(categories) {
+    catGrid.innerHTML = '';
+
+    if (!categories || categories.length === 0) {
+        catGrid.innerHTML = `
+            <p style="grid-column:1/-1;text-align:center;color:var(--text-muted);
+                      font-family:'Cormorant Garamond',serif;font-size:18px;
+                      font-style:italic;padding:40px 0;">
+                No photos found. Add images to the Images/ folder and refresh.
+            </p>`;
+        return;
+    }
+
+    categories.forEach(cat => {
+        const card = makeCatCard(cat.cover, cat.title, cat.icon, () => openCategory(cat));
+        catGrid.appendChild(card);
+    });
+}
+
+async function loadGallery() {
+    // Show a loading state
+    catGrid.innerHTML = `
+        <p style="grid-column:1/-1;text-align:center;color:var(--text-muted);
+                  font-family:'Cormorant Garamond',serif;font-size:18px;
+                  font-style:italic;padding:40px 0;letter-spacing:1px;">
+            Loading gallery…
+        </p>`;
+
+    try {
+        const res        = await fetch('/api/gallery');
+        const categories = await res.json();
+        buildCategoryGrid(categories);
+    } catch (err) {
+        // Server not running — show a clear, helpful message
+        catGrid.innerHTML = `
+            <div style="grid-column:1/-1;text-align:center;padding:48px 24px;">
+                <p style="color:var(--gold);font-family:'Cinzel',serif;
+                          font-size:16px;letter-spacing:2px;margin-bottom:12px;">
+                    SERVER NOT RUNNING
+                </p>
+                <p style="color:var(--text-muted);font-family:'Cormorant Garamond',serif;
+                          font-size:17px;font-style:italic;line-height:1.8;">
+                    Open a terminal in the project folder and run:<br>
+                    <code style="color:var(--gold);font-style:normal;
+                                 background:rgba(212,175,55,0.08);padding:4px 12px;
+                                 border-radius:3px;font-size:14px;letter-spacing:1px;">
+                        npm start
+                    </code><br><br>
+                    Then open <strong style="color:var(--gold);">http://localhost:3000</strong>
+                </p>
+            </div>`;
+    }
+}
+
+
+/* ============================================================
+   LEVEL 1 → LEVEL 2 or 3 on category click
+   ============================================================ */
+function openCategory(cat) {
+    activeCategoryData = cat;
+
+    // A category can have subfolders, direct photos, or both.
+    // If it has subfolders, show them. If it has photos (with or without
+    // subfolders), also offer the direct photos as an "All Photos" option.
+    const hasSubfolders = cat.subfolders && cat.subfolders.length > 0;
+    const hasPhotos     = cat.photos && cat.photos.length > 0;
+
+    if (hasSubfolders) {
+        showSubFolderView(cat);
+    } else if (hasPhotos) {
+        showPhotoGrid(cat.photos, cat.title, 'All Categories', () => backToCategories());
+    }
+
+    document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+
+/* ============================================================
+   LEVEL 2 — Sub-folder picker
+   ============================================================ */
+function showSubFolderView(cat) {
+    subFolderTitle.textContent = cat.title;
+    subFolderGrid.innerHTML    = '';
+
+    // If the category also has direct photos alongside subfolders,
+    // add an "All Photos" card at the top
+    if (cat.photos && cat.photos.length > 0) {
+        const allCard = makeCatCard(
+            cat.cover,
+            'All Photos',
+            '🗂️',
+            () => {
+                showPhotoGrid(cat.photos, cat.title + ' — All Photos', cat.title, () => showSubFolderView(cat));
+                document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        );
+        subFolderGrid.appendChild(allCard);
+    }
+
+    cat.subfolders.forEach(sub => {
+        const cover = sub.cover || (sub.photos && sub.photos[0] ? sub.photos[0].src : '');
+        const card  = makeCatCard(cover, sub.title, sub.icon || '📁', () => {
+            // Sub can itself have subfolders (3rd level) or just photos
+            if (sub.subfolders && sub.subfolders.length > 0) {
+                showSubFolderView(sub);
+            } else {
+                showPhotoGrid(sub.photos, sub.title, cat.title, () => showSubFolderView(cat));
+            }
+            document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        subFolderGrid.appendChild(card);
+    });
+
+    catGrid.style.display       = 'none';
+    subGallery.style.display    = 'none';
+    subFolderView.style.display = 'block';
+}
+
+
+/* ============================================================
+   LEVEL 3 — Photo grid
+   ============================================================ */
+let currentBackAction = null;
+
+function showPhotoGrid(photos, title, backLabel, backAction) {
+    subGalleryTitle.textContent = title;
+    subBackLabel.textContent    = backLabel;
+    currentBackAction           = backAction;
+
+    subGalleryGrid.innerHTML = '';
+    photos.forEach((photo, idx) => {
+        const item = document.createElement('div');
+        item.className = 'sub-photo-item';
+        item.innerHTML = `<img src="${photo.src}" alt="${photo.alt}" loading="lazy">`;
+        item.addEventListener('click', () => openLightbox(photos, idx));
+        subGalleryGrid.appendChild(item);
+    });
+
+    catGrid.style.display       = 'none';
+    subFolderView.style.display = 'none';
+    subGallery.style.display    = 'block';
+}
+
+
+/* ============================================================
+   Back to Level 1 (main categories)
+   ============================================================ */
+function backToCategories() {
+    subGallery.style.display    = 'none';
+    subFolderView.style.display = 'none';
+    catGrid.style.display       = 'grid';
+}
+
+subBackBtn.addEventListener('click', () => {
+    subGallery.style.display    = 'none';
+    subFolderView.style.display = 'none';
+    if (typeof currentBackAction === 'function') currentBackAction();
+    document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+document.getElementById('backToCategoriesBtn').addEventListener('click', () => {
+    subFolderView.style.display = 'none';
+    catGrid.style.display       = 'grid';
+    document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+
+/* ============================================================
+   LIGHTBOX
+   ============================================================ */
+function openLightbox(photos, index) {
+    currentPhotos = photos;
+    currentIndex  = index;
+    showLightboxPhoto(index);
+    lightbox.style.display       = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+
+function showLightboxPhoto(index) {
+    const photo = currentPhotos[index];
+    lightboxImg.style.opacity = '0';
+    lightboxImg.src = photo.src;
+    lightboxImg.alt = photo.alt;
+    lightboxImg.onload = () => { lightboxImg.style.opacity = '1'; };
+    if (lightboxImg.complete) lightboxImg.style.opacity = '1';
+
+    lightboxCounter.textContent   = `${index + 1} / ${currentPhotos.length}`;
+    lightboxPrev.style.visibility = index === 0 ? 'hidden' : 'visible';
+    lightboxNext.style.visibility = index === currentPhotos.length - 1 ? 'hidden' : 'visible';
+}
+
+function closeLightbox() {
+    lightbox.style.display       = 'none';
+    document.body.style.overflow = '';
+    lightboxImg.src = '';
+}
+
+function lightboxGoNext() {
+    if (currentIndex < currentPhotos.length - 1) { currentIndex++; showLightboxPhoto(currentIndex); }
+}
+function lightboxGoPrev() {
+    if (currentIndex > 0) { currentIndex--; showLightboxPhoto(currentIndex); }
+}
+
+lightboxClose.addEventListener('click', closeLightbox);
+lightboxBg.addEventListener('click', closeLightbox);
+lightboxPrev.addEventListener('click', e => { e.stopPropagation(); lightboxGoPrev(); });
+lightboxNext.addEventListener('click', e => { e.stopPropagation(); lightboxGoNext(); });
+
+document.addEventListener('keydown', e => {
+    if (lightbox.style.display !== 'flex') return;
+    if (e.key === 'Escape')     closeLightbox();
+    if (e.key === 'ArrowRight') lightboxGoNext();
+    if (e.key === 'ArrowLeft')  lightboxGoPrev();
+});
+
+let touchStartX = 0;
+lightbox.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+lightbox.addEventListener('touchend',   e => {
+    const diff = touchStartX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) diff > 0 ? lightboxGoNext() : lightboxGoPrev();
+});
+
+
+/* ============================================================
+   VIDEO GALLERY — auto-scanned from videos/ folder
+   ============================================================ */
+const videoCatGrid   = document.getElementById('videoCategoryGrid');
+const videoSubGal    = document.getElementById('videoSubGallery');
+const videoGrid      = document.getElementById('videoGrid');
+const videoSubTitle  = document.getElementById('videoSubTitle');
+const videoBackBtn   = document.getElementById('videoBackBtn');
+const videoBackLabel = document.getElementById('videoBackLabel');
+const videoGallerySub = document.getElementById('videoGallerySub');
+
+let currentVideoBackAction = null;
+
+function makeVideoCatCard(cat, onClick) {
+    const card = document.createElement('div');
+    card.className = 'cat-card video-cat-card';
+    card.innerHTML = `
+        <div class="cat-card-img-wrap video-cat-thumb">
+            <div class="video-cat-icon-wrap">
+                <span class="video-cat-big-icon">${cat.icon}</span>
+                <span class="video-count-badge">${countVideos(cat)} video${countVideos(cat) !== 1 ? 's' : ''}</span>
+            </div>
+            <div class="cat-card-overlay">
+                <span class="cat-card-explore">Watch Videos ›</span>
+            </div>
+        </div>
+        <div class="cat-card-label">
+            <span class="cat-card-icon">${cat.icon}</span>
+            <span class="cat-card-name">${cat.title}</span>
+        </div>`;
+    card.addEventListener('click', onClick);
+    return card;
+}
+
+function countVideos(cat) {
+    let n = cat.videos ? cat.videos.length : 0;
+    if (cat.subfolders) cat.subfolders.forEach(s => { n += countVideos(s); });
+    return n;
+}
+
+function buildVideoCategoryGrid(categories) {
+    videoCatGrid.innerHTML = '';
+
+    if (!categories || categories.length === 0) {
+        videoCatGrid.innerHTML = `
+            <p style="grid-column:1/-1;text-align:center;color:var(--text-muted);
+                      font-family:'Cormorant Garamond',serif;font-size:18px;
+                      font-style:italic;padding:40px 0;">
+                No videos found. Add .mp4 files to the videos/ folder and refresh.
+            </p>`;
+        return;
+    }
+
+    categories.forEach(cat => {
+        const card = makeVideoCatCard(cat, () => openVideoCategory(cat));
+        videoCatGrid.appendChild(card);
+    });
+}
+
+function openVideoCategory(cat) {
+    const hasSubfolders = cat.subfolders && cat.subfolders.length > 0;
+    const hasVideos     = cat.videos && cat.videos.length > 0;
+
+    if (hasSubfolders && !hasVideos) {
+        // Only subfolders — show subfolder picker
+        showVideoSubfolderPicker(cat, 'All Videos', () => backToVideoCategories());
+    } else if (hasSubfolders && hasVideos) {
+        // Both — show videos directly (subfolders treated as extra sections)
+        showVideoGrid(cat.videos, cat.title, 'All Videos', () => backToVideoCategories());
+    } else {
+        showVideoGrid(cat.videos, cat.title, 'All Videos', () => backToVideoCategories());
+    }
+
+    document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function showVideoSubfolderPicker(cat, backLabel, backAction) {
+    videoCatGrid.style.display  = 'none';
+    videoSubGal.style.display   = 'block';
+    videoSubTitle.textContent   = cat.title;
+    videoBackLabel.textContent  = backLabel;
+    currentVideoBackAction      = backAction;
+
+    // Build subfolder cards inside the video grid area
+    videoGrid.innerHTML = '';
+    const picker = document.createElement('div');
+    picker.className = 'gallery-categories sub-folder-grid';
+    picker.style.marginBottom = '0';
+
+    cat.subfolders.forEach(sub => {
+        const card = makeVideoCatCard(sub, () => {
+            if (sub.subfolders && sub.subfolders.length > 0) {
+                showVideoSubfolderPicker(sub, cat.title, () => showVideoSubfolderPicker(cat, backLabel, backAction));
+            } else {
+                showVideoGrid(sub.videos, sub.title, cat.title,
+                    () => showVideoSubfolderPicker(cat, backLabel, backAction));
+            }
+            document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        picker.appendChild(card);
+    });
+
+    videoGrid.appendChild(picker);
+}
+
+function showVideoGrid(videos, title, backLabel, backAction) {
+    videoCatGrid.style.display  = 'none';
+    videoSubGal.style.display   = 'block';
+    videoSubTitle.textContent   = title;
+    videoBackLabel.textContent  = backLabel;
+    currentVideoBackAction      = backAction;
+
+    videoGrid.innerHTML = '';
+    videos.forEach(video => {
+        const item = document.createElement('div');
+        item.className = 'video-item';
+        item.innerHTML = `
+            <video controls playsinline preload="metadata">
+                <source src="${video.src}" type="video/${video.src.split('.').pop().toLowerCase().replace('mov','mp4')}">
+                Your browser does not support this video.
+            </video>
+            <p class="video-item-name">${video.name}</p>`;
+        videoGrid.appendChild(item);
+    });
+}
+
+function backToVideoCategories() {
+    videoSubGal.style.display  = 'none';
+    videoCatGrid.style.display = 'grid';
+}
+
+videoBackBtn.addEventListener('click', () => {
+    if (typeof currentVideoBackAction === 'function') currentVideoBackAction();
+    document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+async function loadVideoGallery() {
+    videoCatGrid.innerHTML = `
+        <p style="grid-column:1/-1;text-align:center;color:var(--text-muted);
+                  font-family:'Cormorant Garamond',serif;font-size:18px;
+                  font-style:italic;padding:20px 0;letter-spacing:1px;">
+            Loading videos…
+        </p>`;
+    try {
+        const res        = await fetch('/api/videos');
+        const categories = await res.json();
+        console.log('Video gallery loaded:', categories.length, 'categories');
+        buildVideoCategoryGrid(categories);
+    } catch (err) {
+        videoCatGrid.innerHTML = `
+            <p style="grid-column:1/-1;text-align:center;color:var(--text-muted);
+                      font-family:'Cormorant Garamond',serif;font-size:17px;
+                      font-style:italic;padding:20px 0;">
+                Start the server with <code style="color:var(--gold)">npm start</code>
+                to load videos.
+            </p>`;
+    }
+}
+
+/* ============================================================
+   INIT — load gallery from server on page load
+   ============================================================ */
+loadGallery();
+loadVideoGallery();
+</script>
+
+</body>
+</html>
